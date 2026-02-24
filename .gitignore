@@ -1,0 +1,4 @@
+# .gitignore for copilot-repo-whisperer
+tmp/
+*.log
+.DS_Store
